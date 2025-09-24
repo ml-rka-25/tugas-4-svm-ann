@@ -5,10 +5,10 @@
 | (nama)            | (nrp)      |
 
 ## Deskripsi Tugas
-Pada tugas ini, kita akan menggunakan **Stroke Prediction Dataset**. Dataset bisa diakses melalui link berikut:\
-🔗 https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset
+Pada tugas ini, kita akan menggunakan **Rice Type Classification Dataset**. Dataset bisa diakses melalui link berikut:\
+🔗 https://www.kaggle.com/datasets/mssmartypants/rice-type-classification
 
-Tujuan utama dari tugas ini adalah membangun model SVM (Support Vector Machine) atau ANN (Artificial Neural Network) untuk memprediksi risiko stroke seseorang berdasarkan fitur kesehatan dan demografis.
+Tujuan utama dari tugas ini adalah membangun model SVM (Support Vector Machine) atau ANN (Artificial Neural Network) untuk menentukan jenis beras berdasarkan karakteristik fisik beras.
 
 Langkah-langkah yang harus dilakukan antara lain:
 
